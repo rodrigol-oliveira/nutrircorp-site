@@ -140,3 +140,12 @@ nav a:hover{color:var(--verde-escuro);text-decoration:underline;text-underline-o
 .artigo-cta{background:var(--branco);border:1px solid var(--linha);border-left:6px solid var(--verde);border-radius:var(--raio);
   padding:24px 26px;margin:40px 0 24px}
 .artigo-cta h2{margin-top:0}
+
+/* lista de artigos na página inicial */
+.artigos-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:24px}
+.artigo-cartao{position:relative;display:block;background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);
+  padding:26px 26px 22px;text-decoration:none;color:var(--tinta);transition:border-color .15s,transform .15s}
+.artigo-cartao:hover{border-color:var(--verde);transform:translateY(-2px)}
+.artigo-cartao .ponto{position:static;display:inline-block;margin-bottom:10px}
+.artigo-cartao p{color:var(--suave);font-size:.95rem}
+.artigo-cartao .ler{font-weight:700;color:var(--verde-escuro)}
