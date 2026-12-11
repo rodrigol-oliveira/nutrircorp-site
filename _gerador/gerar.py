@@ -9,6 +9,9 @@ import urllib.parse
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+# muda a cada geração: força o navegador a baixar o estilo novo
+import hashlib
+VERSAO_CSS = hashlib.md5((RAIZ / "estilo.css").read_bytes()).hexdigest()[:8]
 SITE = "https://nutrircorp.com.br"
 WHATS = "5511947055037"
 URLS = {"pt": f"{SITE}/", "en": f"{SITE}/en/", "es": f"{SITE}/es/"}
@@ -423,7 +426,7 @@ def pagina(lang: str) -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Questrial&family=Great+Vibes&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{r}estilo.css">
+<link rel="stylesheet" href="{r}estilo.css?v={VERSAO_CSS}">
 <script type="application/ld+json">
 {json.dumps(ld_negocio, ensure_ascii=False, indent=1)}
 </script>
