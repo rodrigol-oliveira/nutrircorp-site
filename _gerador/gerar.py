@@ -365,7 +365,20 @@ def pagina(lang: str) -> str:
         "description": t["ld_desc"], "url": URLS[lang], "image": f"{SITE}/img/sarah-retrato.jpg",
         "telephone": "+55-11-94705-5037", "inLanguage": HREFLANG[lang],
         "areaServed": [{"@type": "City", "name": "São Paulo"}, {"@type": "Place", "name": "Online"}],
-        "sameAs": ["https://www.instagram.com/sarah.nutrir/"],
+        "sameAs": ["https://www.instagram.com/sarah.nutrir/", "https://www.linkedin.com/in/saraholiveira-nutrir/"],
+        "founder": {"@id": SITE + "/#sarah"},
+    }
+    ld_pessoa = {
+        "@context": "https://schema.org", "@type": "Person", "@id": SITE + "/#sarah",
+        "name": "Sarah Oliveira", "url": URLS[lang], "image": f"{SITE}/img/sarah-retrato.jpg",
+        "jobTitle": {"pt": "Nutricionista", "en": "Clinical Nutritionist", "es": "Nutricionista clínica"}[lang],
+        "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Registro profissional",
+                          "name": "CRN-3 89137",
+                          "recognizedBy": {"@type": "Organization",
+                                           "name": "Conselho Regional de Nutricionistas da 3ª Região (CRN-3)"}},
+        "knowsAbout": ["Nutrição clínica", "Nutrição da pessoa idosa", "Sarcopenia", "Nutrição enteral",
+                       "Doença renal", "Desnutrição", "Disfagia"],
+        "sameAs": ["https://www.instagram.com/sarah.nutrir/", "https://www.linkedin.com/in/saraholiveira-nutrir/"],
     }
     ld_faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
@@ -432,6 +445,9 @@ def pagina(lang: str) -> str:
 </script>
 <script type="application/ld+json">
 {json.dumps(ld_faq, ensure_ascii=False, indent=1)}
+</script>
+<script type="application/ld+json">
+{json.dumps(ld_pessoa, ensure_ascii=False, indent=1)}
 </script>
 </head>
 <body>
