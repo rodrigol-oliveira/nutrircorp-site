@@ -45,7 +45,7 @@ T = {
     og_locale="pt_BR", ld_desc="Nutrição clínica online e em domicílio, com cuidado especial para a pessoa idosa.",
     pular="Pular para o conteúdo", marca_aria="Sarah Oliveira, Nutricionista, CRN-3 89137 — início",
     logo_alt="Sarah Oliveira · Nutricionista · CRN-3 89137", nav_aria="Seções do site",
-    nav=[("para-quem", "Para quem"), ("sarcopenia", "Sarcopenia"), ("como-funciona", "Como funciona"), ("sobre", "Sobre"),
+    menu="Menu", nav=[("para-quem", "Para quem"), ("como-funciona", "Como funciona"), ("sobre", "Sobre"),
          ("empresas", "Empresas"), ("artigos", "Artigos"), ("perguntas", "Dúvidas"), ("contato", "Contato")],
     agendar="Agendar", wa_msg="Olá, Sarah! Vim pelo site e gostaria de agendar uma consulta.",
     wa_empresa="Olá, Sarah! Represento uma empresa e gostaria de conversar sobre palestras ou programas de nutrição.",
@@ -150,7 +150,7 @@ T = {
     og_locale="en_GB", ld_desc="Online clinical nutrition and home visits in São Paulo, with special care for older adults.",
     pular="Skip to content", marca_aria="Sarah Oliveira, Nutritionist, CRN-3 89137 — home",
     logo_alt="Sarah Oliveira · Nutritionist · CRN-3 89137", nav_aria="Site sections",
-    nav=[("para-quem", "Who it's for"), ("sarcopenia", "Sarcopenia"), ("como-funciona", "How it works"), ("sobre", "About"),
+    menu="Menu", nav=[("para-quem", "Who it's for"), ("como-funciona", "How it works"), ("sobre", "About"),
          ("empresas", "Companies"), ("perguntas", "FAQ"), ("contato", "Contact")],
     agendar="Book", wa_msg="Hello Sarah! I found your website and would like to book a consultation.",
     wa_empresa="Hello Sarah! I represent a company and would like to talk about nutrition talks or wellbeing programmes.",
@@ -251,7 +251,7 @@ T = {
     og_locale="es_ES", ld_desc="Nutrición clínica online y a domicilio en São Paulo, con atención especial a las personas mayores.",
     pular="Saltar al contenido", marca_aria="Sarah Oliveira, Nutricionista, CRN-3 89137 — inicio",
     logo_alt="Sarah Oliveira · Nutricionista · CRN-3 89137", nav_aria="Secciones del sitio",
-    nav=[("para-quem", "Para quién"), ("sarcopenia", "Sarcopenia"), ("como-funciona", "Cómo funciona"), ("sobre", "Sobre mí"),
+    menu="Menú", nav=[("para-quem", "Para quién"), ("como-funciona", "Cómo funciona"), ("sobre", "Sobre mí"),
          ("empresas", "Empresas"), ("perguntas", "Preguntas"), ("contato", "Contacto")],
     agendar="Agendar", wa_msg="¡Hola, Sarah! Vi tu sitio web y me gustaría agendar una consulta.",
     wa_empresa="¡Hola, Sarah! Represento a una empresa y me gustaría hablar sobre charlas o programas de nutrición.",
@@ -439,9 +439,15 @@ def pagina(lang: str) -> str:
     <a href="#inicio" class="marca" aria-label="{t["marca_aria"]}">
       <img src="{r}img/logo-horizontal.webp" alt="{t["logo_alt"]}" width="900" height="229">
     </a>
-    <nav aria-label="{t["nav_aria"]}">
+    <nav class="menu-largo" aria-label="{t["nav_aria"]}">
 {nav}
     </nav>
+    <details class="menu-curto">
+      <summary>{t["menu"]}</summary>
+      <nav aria-label="{t["nav_aria"]}">
+{nav}
+      </nav>
+    </details>
     <div class="idiomas" role="navigation" aria-label="{t["seletor_aria"]}">{seletor}</div>
     <a class="botao botao-pequeno" href="{wa_link}" target="_blank" rel="noopener">{t["agendar"]}</a>
   </div>
