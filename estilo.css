@@ -117,3 +117,26 @@ nav a:hover{color:var(--verde-escuro);text-decoration:underline;text-underline-o
 .whats-flutuante svg{width:34px;height:34px;fill:#fff}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
+
+/* perguntas frequentes */
+.faixa-estreita{max-width:860px}
+.faq{margin-top:24px;display:grid;gap:12px}
+.faq details{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:4px 22px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--verde-texto);padding:16px 28px 16px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:1.5rem;color:var(--verde)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--suave);margin:0 0 16px}
+.menor{font-size:.88rem;opacity:.9}
+
+/* artigos */
+.artigo{max-width:760px;padding-top:40px;padding-bottom:56px}
+.artigo h1{font-size:clamp(1.8rem,4vw,2.6rem)}
+.artigo h2{font-size:1.5rem;margin-top:1.6em}
+.artigo ul{padding-left:1.2em}
+.artigo li{margin:.45em 0}
+.artigo li::marker{color:var(--verde)}
+.artigo-autoria{color:var(--suave);font-size:.95rem;border-bottom:1px solid var(--linha);padding-bottom:16px;margin-bottom:24px}
+.artigo-cta{background:var(--branco);border:1px solid var(--linha);border-left:6px solid var(--verde);border-radius:var(--raio);
+  padding:24px 26px;margin:40px 0 24px}
+.artigo-cta h2{margin-top:0}
