@@ -1,0 +1,119 @@
+/* Sarah Oliveira · Nutricionista — paleta da identidade visual */
+:root{
+  --verde:#6D9E4C;        /* cor da marca */
+  --verde-escuro:#3F6B2A; /* texto e botões (contraste AA com branco) */
+  --verde-texto:#2F4F20;
+  --vermelho:#EE3B4B; --laranja:#F7933D; --amarelo:#F1D643;
+  --fundo:#F5F7F2; --branco:#fff; --tinta:#25301F; --suave:#56624E; --linha:#DCE5D3;
+  --raio:22px; --sombra:0 10px 30px rgba(47,79,32,.10);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--fundo);color:var(--tinta);
+  font:19px/1.65 "Century Gothic","Questrial",system-ui,-apple-system,"Segoe UI",sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--verde-escuro)}
+a:focus-visible,.botao:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+h1,h2,h3{color:var(--verde-texto);line-height:1.2;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(2rem,4.6vw,3.2rem)}
+h1 em{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;color:var(--verde);font-size:1.25em;line-height:1}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.faixa{max-width:1160px;margin:0 auto;padding:0 16px}
+.pular{position:absolute;left:-999px;top:8px;background:var(--branco);padding:8px 12px;border-radius:8px;z-index:30}
+.pular:focus{left:8px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(245,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.topo .faixa{display:flex;align-items:center;gap:20px;min-height:76px}
+.marca img{width:230px}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;color:var(--tinta);font-size:.95rem}
+nav a:hover{color:var(--verde-escuro);text-decoration:underline;text-underline-offset:4px}
+@media (max-width:900px){nav{display:none}.topo .botao-pequeno{margin-left:auto}.marca img{width:190px}}
+
+/* botões */
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;
+  border-radius:999px;background:var(--verde-escuro);color:#fff;text-decoration:none;font-weight:700;font-size:1.02rem;
+  box-shadow:0 6px 16px rgba(63,107,42,.25);transition:transform .15s,background .15s}
+.botao:hover{background:var(--verde-texto);transform:translateY(-1px)}
+.botao svg{width:24px;height:24px;fill:currentColor}
+.botao-claro{background:var(--branco);color:var(--verde-escuro);border:2px solid var(--verde);box-shadow:none}
+.botao-claro:hover{background:#EEF4E8}
+.botao-pequeno{min-height:44px;padding:8px 20px;font-size:.95rem}
+.botao-grande{font-size:1.15rem;min-height:60px;padding:14px 30px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:48px 0 64px}
+.hero::before{content:"";position:absolute;right:-120px;top:-40px;width:620px;height:810px;
+  background:url(img/marca-dagua.webp) no-repeat right top/contain;opacity:.55;pointer-events:none}
+.hero-grade{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.sobretitulo{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700;color:var(--verde);margin-bottom:.6em}
+.lead{font-size:1.15rem;color:var(--suave);max-width:36em}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 14px}
+.local{font-size:.95rem;color:var(--suave)}
+.hero-foto{margin:0;position:relative}
+.hero-foto img{border-radius:220px 220px var(--raio) var(--raio);box-shadow:var(--sombra);aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
+.hero-foto::after{content:"";position:absolute;inset:auto -14px -14px auto;width:110px;height:110px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--amarelo) 0 18%,transparent 19%),
+             radial-gradient(circle at 70% 45%,var(--laranja) 0 14%,transparent 15%),
+             radial-gradient(circle at 40% 75%,var(--vermelho) 0 11%,transparent 12%);z-index:-1}
+@media (max-width:860px){.hero{padding-top:28px}.hero-grade{grid-template-columns:1fr;gap:28px}.hero-foto{max-width:420px;margin:0 auto}
+  .hero::before{opacity:.3;width:420px}}
+
+/* seções */
+.secao{padding:72px 0}
+.secao-destaque{background:var(--branco)}
+.secao-sobre{background:linear-gradient(180deg,var(--fundo),#EAF1E3)}
+.duas-colunas{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.duas-colunas.invertida{grid-template-columns:.85fr 1.15fr}
+@media (max-width:860px){.duas-colunas,.duas-colunas.invertida{grid-template-columns:1fr;gap:32px}
+  .duas-colunas .foto-arredondada{max-width:420px;margin:0 auto}}
+.foto-arredondada{margin:0}
+.foto-arredondada img{border-radius:var(--raio);box-shadow:var(--sombra);aspect-ratio:4/5;object-fit:cover}
+
+.cartoes{list-style:none;padding:0;margin:28px 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.cartoes li{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:20px 22px 20px 52px;position:relative}
+.ponto{position:absolute;left:22px;top:28px;width:14px;height:14px;border-radius:50%}
+.p1{background:var(--verde)}.p2{background:var(--laranja)}.p3{background:var(--vermelho)}.p4{background:var(--amarelo)}
+.nota{color:var(--suave);font-size:.95rem}
+
+.sinais-titulo{font-weight:700;margin-bottom:.3em}
+.sinais{margin:0 0 1.1em;padding-left:1.2em}
+.sinais li{margin:.25em 0}
+.sinais li::marker{color:var(--laranja)}
+
+.passos{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:p}
+.passos li{background:var(--branco);border-radius:var(--raio);padding:24px 20px;text-align:center;border:1px solid var(--linha)}
+.passos img{width:112px;margin:0 auto 12px}
+.passos p{font-size:.95rem;color:var(--suave);margin:0}
+@media (max-width:1000px){.passos{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}
+
+.selo{width:150px;margin-top:10px;opacity:.95}
+
+.secao-contato{background:var(--verde-escuro);color:#fff}
+.secao-contato h2,.secao-contato .sobretitulo{color:#fff}
+.secao-contato .sobretitulo{opacity:.85}
+.secao-contato .botao{background:#fff;color:var(--verde-escuro)}
+.secao-contato .botao:hover{background:#EEF4E8}
+.contato-grade{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media (max-width:860px){.contato-grade{grid-template-columns:1fr}}
+.contatos{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.contatos li{display:flex;gap:16px;align-items:flex-start}
+.contatos a{color:#fff}
+.ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--verde);display:grid;place-items:center}
+.ic svg{width:24px;height:24px;fill:#fff}
+
+.rodape{padding:40px 0 90px;background:var(--fundo);font-size:.95rem}
+.rodape-grade{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.rodape img{width:200px}
+.rodape p{margin:.2em 0}
+.aviso{color:var(--suave);font-size:.85rem}
+
+.whats-flutuante{position:fixed;right:18px;bottom:18px;z-index:25;width:62px;height:62px;border-radius:50%;
+  background:#1FA855;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.whats-flutuante svg{width:34px;height:34px;fill:#fff}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
