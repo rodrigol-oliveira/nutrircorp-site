@@ -42,7 +42,7 @@ T = {
 "pt": dict(
     titulo="Sarah Oliveira · Nutricionista · Nutrição clínica online e em domicílio",
     descricao=("Sarah Oliveira, nutricionista (CRN-3 89137), pós-graduada em Nutrição Clínica, com mais de 8 anos de experiência "
-               "hospitalar. Consultas online para o Brasil e o exterior, em português, inglês e espanhol, e em domicílio em São Paulo, "
+               "hospitalar. Consultas online para o Brasil e o exterior e em domicílio em São Paulo, "
                "com cuidado especial para a pessoa idosa."),
     og_desc="Nutrição clínica online para o Brasil e o exterior e em domicílio em São Paulo, com cuidado especial para a pessoa idosa.",
     og_locale="pt_BR", ld_desc="Nutrição clínica online e em domicílio, com cuidado especial para a pessoa idosa.",
@@ -57,7 +57,7 @@ T = {
     lead=("Atendimento online para o Brasil e o exterior e em domicílio em São Paulo, com a experiência de mais de 8 anos em "
           "hospitais: para pessoas idosas, para quem está se recuperando de uma internação e para quem convive com doenças crônicas."),
     bt_whats="Agendar pelo WhatsApp", bt_conhecer="Conhecer o atendimento",
-    local="Online para o Brasil e o exterior · Em domicílio em toda São Paulo · Em português, inglês e espanhol",
+    local="Online para o Brasil e o exterior · Em domicílio em toda São Paulo",
     foto_alt="Sarah Oliveira, nutricionista, de jaleco branco, sorrindo",
     pq_eyebrow="Para quem é", pq_h2="Quando procurar uma nutricionista clínica",
     pq=["Perda de peso ou de apetite, ou a sensação de que a comida já não tem o mesmo gosto",
@@ -90,12 +90,12 @@ T = {
     sb_p1=("Sou nutricionista (CRN-3 89137), pós-graduada em Nutrição Clínica, com mais de 8 anos de experiência em hospitais "
            "como o HCor, o Hospital Santa Marcelina e a UTI do Hospital Jardim Helena. Foi lá que aprendi a cuidar de pacientes "
            "complexos, com alimentação por sonda, doença renal e recuperação de internações, e descobri minha paixão: a pessoa idosa."),
-    sb_p2=("Hoje levo essa experiência para a casa do paciente e para as consultas online, em português, inglês e espanhol. "
+    sb_p2=("Hoje levo essa experiência para a casa do paciente e para as consultas online. "
            "Acredito que comer bem precisa caber na vida real: na história, no paladar e na rotina de cada um. Por isso, trago a "
            "família e os cuidadores para perto do cuidado e construo, junto com o paciente, um caminho possível para manter a força, "
            "a disposição e o prazer à mesa."),
     em_eyebrow="Para empresas", em_h2="Nutrição e envelhecimento saudável para equipes",
-    em_intro="Levo a experiência clínica para empresas no Brasil e no exterior, online, em português, inglês ou espanhol.",
+    em_intro="Levo a experiência clínica para empresas no Brasil e no exterior, online.",
     em=[("Palestras e workshops", "Envelhecimento saudável, sarcopenia e alimentação para manter a força e a energia ao longo da vida."),
         ("Programas de bem-estar", "Conteúdo e acompanhamento nutricional online para colaboradores, adaptados à cultura da empresa."),
         ("Apoio a quem cuida", "Orientação para colaboradores que cuidam de pais idosos, inclusive à distância."),
@@ -111,7 +111,7 @@ T = {
           "Em toda a cidade de São Paulo. Em outras cidades e estados, o atendimento em domicílio também é possível, com agendamento "
           "antecipado, e as condições de deslocamento são combinadas caso a caso. Entre em contato pelo WhatsApp para saber mais."),
          ("Atende pacientes que moram fora do Brasil?",
-          "Sim, online, em português, inglês ou espanhol, com horários combinados conforme o fuso horário. Atendo também famílias "
+          "Sim, online, com horários combinados conforme o fuso horário. Atendo também famílias "
           "brasileiras que moram no exterior e filhos que acompanham, de longe, os pais que vivem no Brasil. Sou nutricionista "
           "registrada no Brasil (CRN-3 89137); para quem mora em outro país, o acompanhamento é feito em conjunto com o médico local."),
          ("Atende pacientes com alimentação por sonda ou doença renal?",
@@ -145,11 +145,11 @@ T = {
     seletor_aria="Idioma do site",
 ),
 "en": dict(
-    titulo="Sarah Oliveira · Clinical Nutritionist · Online consultations in English, Portuguese and Spanish",
+    titulo="Sarah Oliveira · Clinical Nutritionist · Online clinical nutrition consultations",
     descricao=("Sarah Oliveira, registered nutritionist in Brazil (CRN-3 89137) with a postgraduate degree in Clinical Nutrition and "
-               "over 8 years of hospital experience. Online consultations worldwide in English, Portuguese and Spanish, with special "
+               "over 8 years of hospital experience. Online consultations worldwide, with special "
                "care for older adults. Talks and wellbeing programmes for companies."),
-    og_desc="Online clinical nutrition worldwide, in English, Portuguese and Spanish, with special care for older adults.",
+    og_desc="Online clinical nutrition worldwide, with special care for older adults.",
     og_locale="en_GB", ld_desc="Online clinical nutrition and home visits in São Paulo, with special care for older adults.",
     pular="Skip to content", marca_aria="Sarah Oliveira, Nutritionist, CRN-3 89137 — home",
     logo_alt="Sarah Oliveira · Nutritionist · CRN-3 89137", nav_aria="Site sections",
@@ -159,11 +159,11 @@ T = {
     wa_empresa="Hello Sarah! I represent a company and would like to talk about nutrition talks or wellbeing programmes.",
     eyebrow="Clinical nutrition · Online worldwide",
     h1="Nutrition care to age with <em>autonomy</em> and the pleasure of eating",
-    lead=("Online consultations in English, Portuguese and Spanish, wherever you live, and home visits in São Paulo, Brazil. "
+    lead=("Online consultations wherever you live, and home visits in São Paulo, Brazil. "
           "Over 8 years of hospital experience caring for older adults, people recovering from a hospital stay and people "
           "living with chronic conditions."),
     bt_whats="Book on WhatsApp", bt_conhecer="How it works",
-    local="Online worldwide · Home visits in São Paulo, Brazil · English, Portuguese and Spanish",
+    local="Online worldwide · Home visits in São Paulo, Brazil",
     foto_alt="Sarah Oliveira, nutritionist, wearing a white coat and smiling",
     pq_eyebrow="Who it's for", pq_h2="When to see a clinical nutritionist",
     pq=["Weight loss or poor appetite, or feeling that food no longer tastes the same",
@@ -197,11 +197,11 @@ T = {
            "of experience in hospitals in São Paulo, such as HCor, Hospital Santa Marcelina and the ICU of Hospital Jardim Helena. "
            "That is where I learned to care for complex patients, with tube feeding, kidney disease and recovery after hospital stays, "
            "and where I found my passion: older adults."),
-    sb_p2=("Today I bring this experience to online consultations in English, Portuguese and Spanish, and to home visits in São Paulo. "
+    sb_p2=("Today I bring this experience to online consultations and to home visits in São Paulo. "
            "I believe eating well has to fit real life: each person's story, taste and routine. That is why I bring family and carers "
            "closer and build, together with the patient, a realistic way to keep strength, energy and the pleasure of eating."),
     em_eyebrow="For companies", em_h2="Nutrition and healthy ageing for your team",
-    em_intro="I bring clinical experience to companies in Europe, Brazil and worldwide, online, in English, Portuguese or Spanish.",
+    em_intro="I bring clinical experience to companies in Europe, Brazil and worldwide, online.",
     em=[("Talks and workshops", "Healthy ageing, sarcopenia and eating to keep strength and energy throughout life."),
         ("Wellbeing programmes", "Online nutrition content and support for employees, adapted to your company's culture."),
         ("Support for working carers", "Guidance for employees who look after ageing parents, including from abroad."),
@@ -210,7 +210,7 @@ T = {
     ar_eyebrow="", ar_h2="", ler="", artigos=[],
     fq_eyebrow="Frequently asked questions", fq_h2="Common questions about the consultations",
     faq=[("Do you see patients who live outside Brazil?",
-          "Yes, online, in English, Portuguese or Spanish, at times arranged around your time zone. I'm a registered nutritionist "
+          "Yes, online, at times arranged around your time zone. I'm a registered nutritionist "
           "in Brazil (CRN-3 89137); for patients living in other countries, care is provided alongside their local doctor."),
          ("How does an online consultation work?",
           "It takes place by video call, with the same careful listening and assessment as an in-person visit. A family member or carer "
@@ -246,11 +246,11 @@ T = {
     seletor_aria="Site language",
 ),
 "es": dict(
-    titulo="Sarah Oliveira · Nutricionista clínica · Consultas online en español, portugués e inglés",
+    titulo="Sarah Oliveira · Nutricionista clínica · Consultas online de nutrición clínica",
     descricao=("Sarah Oliveira, nutricionista registrada en Brasil (CRN-3 89137), con posgrado en Nutrición Clínica y más de 8 años "
-               "de experiencia hospitalaria. Consultas online en todo el mundo, en español, portugués e inglés, con atención especial "
+               "de experiencia hospitalaria. Consultas online en todo el mundo, con atención especial "
                "a las personas mayores. Charlas y programas de bienestar para empresas."),
-    og_desc="Nutrición clínica online en todo el mundo, en español, portugués e inglés, con atención especial a las personas mayores.",
+    og_desc="Nutrición clínica online en todo el mundo, con atención especial a las personas mayores.",
     og_locale="es_ES", ld_desc="Nutrición clínica online y a domicilio en São Paulo, con atención especial a las personas mayores.",
     pular="Saltar al contenido", marca_aria="Sarah Oliveira, Nutricionista, CRN-3 89137 — inicio",
     logo_alt="Sarah Oliveira · Nutricionista · CRN-3 89137", nav_aria="Secciones del sitio",
@@ -260,11 +260,11 @@ T = {
     wa_empresa="¡Hola, Sarah! Represento a una empresa y me gustaría hablar sobre charlas o programas de nutrición.",
     eyebrow="Nutrición clínica · Online en todo el mundo",
     h1="Cuidado nutricional para envejecer con <em>autonomía</em> y placer de comer",
-    lead=("Consultas online en español, portugués e inglés, vivas donde vivas, y visitas a domicilio en São Paulo, Brasil. "
+    lead=("Consultas online, vivas donde vivas, y visitas a domicilio en São Paulo, Brasil. "
           "Más de 8 años de experiencia hospitalaria cuidando a personas mayores, a quienes se recuperan de una internación "
           "y a quienes conviven con enfermedades crónicas."),
     bt_whats="Agendar por WhatsApp", bt_conhecer="Cómo funciona",
-    local="Online en todo el mundo · A domicilio en São Paulo, Brasil · Español, portugués e inglés",
+    local="Online en todo el mundo · A domicilio en São Paulo, Brasil",
     foto_alt="Sarah Oliveira, nutricionista, con bata blanca, sonriendo",
     pq_eyebrow="Para quién es", pq_h2="Cuándo consultar a una nutricionista clínica",
     pq=["Pérdida de peso o de apetito, o la sensación de que la comida ya no tiene el mismo sabor",
@@ -298,12 +298,12 @@ T = {
            "en hospitales de São Paulo como HCor, Hospital Santa Marcelina y la UCI del Hospital Jardim Helena. Allí aprendí a cuidar "
            "a pacientes complejos, con alimentación por sonda, enfermedad renal y recuperación de internaciones, y descubrí mi pasión: "
            "las personas mayores."),
-    sb_p2=("Hoy llevo esa experiencia a las consultas online, en español, portugués e inglés, y a las visitas a domicilio en São Paulo. "
+    sb_p2=("Hoy llevo esa experiencia a las consultas online y a las visitas a domicilio en São Paulo. "
            "Creo que comer bien tiene que caber en la vida real: en la historia, el paladar y la rutina de cada persona. Por eso acerco "
            "a la familia y a los cuidadores y construyo, junto con el paciente, un camino posible para mantener la fuerza, la energía "
            "y el placer en la mesa."),
     em_eyebrow="Para empresas", em_h2="Nutrición y envejecimiento saludable para equipos",
-    em_intro="Llevo la experiencia clínica a empresas de Europa, América Latina y Brasil, online, en español, portugués o inglés.",
+    em_intro="Llevo la experiencia clínica a empresas de Europa, América Latina y Brasil, online.",
     em=[("Charlas y talleres", "Envejecimiento saludable, sarcopenia y alimentación para mantener la fuerza y la energía a lo largo de la vida."),
         ("Programas de bienestar", "Contenido y acompañamiento nutricional online para colaboradores, adaptados a la cultura de la empresa."),
         ("Apoyo a quien cuida", "Orientación para colaboradores que cuidan a padres mayores, incluso a distancia."),
@@ -312,7 +312,7 @@ T = {
     ar_eyebrow="", ar_h2="", ler="", artigos=[],
     fq_eyebrow="Preguntas frecuentes", fq_h2="Dudas comunes sobre la atención",
     faq=[("¿Atiendes a pacientes que viven fuera de Brasil?",
-          "Sí, online, en español, portugués o inglés, con horarios acordados según tu zona horaria. Soy nutricionista registrada "
+          "Sí, online, con horarios acordados según tu zona horaria. Soy nutricionista registrada "
           "en Brasil (CRN-3 89137); para quienes viven en otro país, el acompañamiento se hace junto con su médico local."),
          ("¿Cómo funciona la consulta online?",
           "Se hace por videollamada, con la misma escucha y evaluación de una consulta presencial. Un familiar o cuidador puede "
@@ -363,7 +363,7 @@ def pagina(lang: str) -> str:
         "@context": "https://schema.org", "@type": "ProfessionalService",
         "name": "Sarah Oliveira · " + ("Nutricionista" if lang != "en" else "Nutritionist"),
         "description": t["ld_desc"], "url": URLS[lang], "image": f"{SITE}/img/sarah-retrato.jpg",
-        "telephone": "+55-11-94705-5037", "inLanguage": HREFLANG[lang], "knowsLanguage": ["pt-BR", "en", "es"],
+        "telephone": "+55-11-94705-5037", "inLanguage": HREFLANG[lang],
         "areaServed": [{"@type": "City", "name": "São Paulo"}, {"@type": "Place", "name": "Online"}],
         "sameAs": ["https://www.instagram.com/sarah.nutrir/"],
     }
@@ -569,8 +569,6 @@ def pagina(lang: str) -> str:
     <ul class="contatos">
       <li><span class="ic" aria-hidden="true">{ICONE_CASA}</span>
         <div><strong>{t["formas_t"]}</strong><br>{formas}<br><span class="menor">{t["formas_obs"]}</span></div></li>
-      <li><span class="ic" aria-hidden="true">{ICONE_GLOBO}</span>
-        <div><strong>{t["idiomas_t"]}</strong><br>{t["idiomas"]}</div></li>
       <li><span class="ic" aria-hidden="true">{ICONE_INSTA}</span>
         <div><strong>Instagram</strong><br><a href="https://www.instagram.com/sarah.nutrir/" target="_blank" rel="noopener">@sarah.nutrir</a></div></li>
     </ul>
