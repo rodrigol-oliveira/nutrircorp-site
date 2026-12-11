@@ -361,7 +361,8 @@ def pagina(lang: str) -> str:
         f'\n<link rel="alternate" hreflang="x-default" href="{URLS["en"]}">'
     ld_negocio = {
         "@context": "https://schema.org", "@type": "ProfessionalService",
-        "name": "Sarah Oliveira · " + ("Nutricionista" if lang != "en" else "Nutritionist"),
+        "name": "Sarah Oliveira " + ("Nutricionista Clínica" if lang != "en" else "Clinical Nutritionist"),
+        "alternateName": "Sarah Oliveira Nutricionista",
         "description": t["ld_desc"], "url": URLS[lang], "image": f"{SITE}/img/sarah-retrato.jpg",
         "telephone": "+55-11-94705-5037", "inLanguage": HREFLANG[lang],
         "areaServed": [{"@type": "City", "name": "São Paulo"}, {"@type": "Place", "name": "Online"}],
